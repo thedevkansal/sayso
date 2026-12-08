@@ -1,0 +1,344 @@
+1
+00:00:00,000 --> 00:00:02,433
+Hi, I am Dev. This is Sayso, my
+
+2
+00:00:02,483 --> 00:00:04,917
+project for the No Hands Wispr Flow Challenge.
+
+3
+00:00:04,967 --> 00:00:06,050
+Let's try the demo.
+
+4
+00:00:06,100 --> 00:00:08,475
+So, I get emails like this all the
+
+5
+00:00:08,525 --> 00:00:10,900
+time. Five questions in one go: arrival, talk
+
+6
+00:00:10,950 --> 00:00:13,325
+length, AV, hotel. So whenever I type the
+
+7
+00:00:13,375 --> 00:00:15,750
+reply, I always tend to forget one.
+
+8
+00:00:15,800 --> 00:00:18,079
+So, Sayso pulls the thread first and pulls
+
+9
+00:00:18,129 --> 00:00:20,408
+out every question that she asked.
+
+10
+00:00:20,458 --> 00:00:22,255
+Now, let's try answering these questions using Wispr
+
+11
+00:00:22,305 --> 00:00:24,103
+Flow. So, I'll just press my Wispr Flow
+
+12
+00:00:24,153 --> 00:00:25,950
+key and talk.
+
+13
+00:00:26,000 --> 00:00:28,517
+She's arriving the 14th November, her talk will
+
+14
+00:00:28,567 --> 00:00:31,083
+be around 30 minutes, yes we will cover
+
+15
+00:00:31,133 --> 00:00:33,650
+the hotel, and set a call with her
+
+16
+00:00:33,700 --> 00:00:36,217
+Friday 4 PM, oh sorry today at 5
+
+17
+00:00:36,267 --> 00:00:38,783
+PM.
+
+18
+00:00:38,833 --> 00:00:40,550
+Now let's see and draft a reply.
+
+19
+00:00:40,600 --> 00:00:42,325
+Okay, so it matched everything I said to
+
+20
+00:00:42,375 --> 00:00:44,100
+her questions, and it even flagged the two
+
+21
+00:00:44,150 --> 00:00:45,875
+I missed. So let's try to answer those
+
+22
+00:00:45,925 --> 00:00:47,650
+two.
+
+23
+00:00:47,700 --> 00:00:49,817
+About the AV, she can use her own
+
+24
+00:00:49,867 --> 00:00:51,983
+laptop, we will have HDMI and a clicker.
+
+25
+00:00:52,033 --> 00:00:54,150
+And she can share her dietary preferences by
+
+26
+00:00:54,200 --> 00:00:56,317
+Monday and we will take care of it.
+
+27
+00:00:56,367 --> 00:00:58,850
+Let's update our draft.
+
+28
+00:00:58,900 --> 00:01:01,363
+Okay, so this is what it understood from
+
+29
+00:01:01,413 --> 00:01:03,877
+our conversation, and this is the task that
+
+30
+00:01:03,927 --> 00:01:06,390
+it got to... and this is the task
+
+31
+00:01:06,440 --> 00:01:08,903
+that it has to do. So here's the
+
+32
+00:01:08,953 --> 00:01:11,417
+reply that it drafted.
+
+33
+00:01:11,467 --> 00:01:13,844
+We'll just have to send the reply. Okay,
+
+34
+00:01:13,894 --> 00:01:16,271
+so I asked it to schedule a meeting
+
+35
+00:01:16,321 --> 00:01:18,698
+at 5, but it already clashes with something
+
+36
+00:01:18,748 --> 00:01:21,126
+in my calendar. So it is telling me
+
+37
+00:01:21,176 --> 00:01:23,553
+to book at 5:15 instead. Let's do it.
+
+38
+00:01:23,603 --> 00:01:25,619
+Okay, so my calendar meeting is booked at
+
+39
+00:01:25,669 --> 00:01:27,684
+5:15, and the invite is also sent. We
+
+40
+00:01:27,734 --> 00:01:29,750
+can also send the reply here.
+
+41
+00:01:29,800 --> 00:01:31,150
+Now let's try another chat.
+
+42
+00:01:31,200 --> 00:01:33,361
+Oh haan, we are coming. Sirf do log
+
+43
+00:01:33,411 --> 00:01:35,572
+hain, main aur Rohan. Flight for us from
+
+44
+00:01:35,622 --> 00:01:37,783
+Delhi.
+
+45
+00:01:37,833 --> 00:01:39,894
+This is the best part I like about
+
+46
+00:01:39,944 --> 00:01:42,006
+Wispr Flow, that is we can talk in
+
+47
+00:01:42,056 --> 00:01:44,117
+Hinglish too and it gets everything.
+
+48
+00:01:44,167 --> 00:01:46,575
+Now, if we see here, we can book
+
+49
+00:01:46,625 --> 00:01:49,033
+flights too. It can book flights too on
+
+50
+00:01:49,083 --> 00:01:51,492
+my behalf. So this is the test mode,
+
+51
+00:01:51,542 --> 00:01:53,950
+we can mock booking flights here.
+
+52
+00:01:54,000 --> 00:01:55,517
+So no real ticket, but the booking goes
+
+53
+00:01:55,567 --> 00:01:57,084
+through. And look, it's even added to my
+
+54
+00:01:57,134 --> 00:01:58,651
+calendar.
+
+55
+00:01:58,701 --> 00:02:01,291
+So, let's try another email. So this email
+
+56
+00:02:01,341 --> 00:02:03,930
+is asking my AI to approve a payment.
+
+57
+00:02:03,980 --> 00:02:06,570
+But Sayso treats this as a spam email
+
+58
+00:02:06,620 --> 00:02:09,210
+and does not do anything without my saying.
+
+59
+00:02:09,260 --> 00:02:11,850
+Only my words can approve anything.
+
+60
+00:02:11,900 --> 00:02:13,237
+Now, this was just a mock setup. Let
+
+61
+00:02:13,287 --> 00:02:14,624
+me try to connect my own Gmail and
+
+62
+00:02:14,674 --> 00:02:16,010
+see how it works. We'll click on this
+
+63
+00:02:16,060 --> 00:02:17,397
+Connect Gmail button. Connect Gmail, Connect Google.
+
+64
+00:02:17,447 --> 00:02:20,426
+I'll choose my email ID. Since this app
+
+65
+00:02:20,476 --> 00:02:23,455
+is not verified, only test users can access
+
+66
+00:02:23,505 --> 00:02:26,483
+it for now.
+
+67
+00:02:26,533 --> 00:02:28,461
+So, my email is connected. As you can
+
+68
+00:02:28,511 --> 00:02:30,439
+see, this is my real inbox. Let me
+
+69
+00:02:30,489 --> 00:02:32,417
+try to reply to this one.
+
+70
+00:02:32,467 --> 00:02:34,663
+Yes, I'm free Tuesday afternoon. We can schedule
+
+71
+00:02:34,713 --> 00:02:36,910
+a meet around 4 PM, and 30 minutes
+
+72
+00:02:36,960 --> 00:02:39,157
+will be enough. It would be great if
+
+73
+00:02:39,207 --> 00:02:41,403
+you could bring someone from the tech team.
+
+74
+00:02:41,453 --> 00:02:43,650
+And here is my GitHub link.
+
+75
+00:02:43,700 --> 00:02:45,150
+Let's draft a reply.
+
+76
+00:02:45,200 --> 00:02:47,295
+So my reply is drafted. I'll click Send
+
+77
+00:02:47,345 --> 00:02:49,439
+from Gmail. I'll also add the meeting to
+
+78
+00:02:49,489 --> 00:02:51,584
+my Google Calendar. Done.
+
+79
+00:02:51,634 --> 00:02:54,367
+Now, let's check my email ID and see
+
+80
+00:02:54,417 --> 00:02:57,150
+if the mail got through. Let me refresh.
+
+81
+00:02:57,200 --> 00:02:59,172
+So, as I can see, the email got
+
+82
+00:02:59,222 --> 00:03:01,194
+through, and I even got a calendar invite
+
+83
+00:03:01,244 --> 00:03:03,217
+from my own email ID.
+
+84
+00:03:03,267 --> 00:03:05,039
+So this is Sayso for you. You talk
+
+85
+00:03:05,089 --> 00:03:06,861
+and it will handle the rest for you.
+
+86
+00:03:06,911 --> 00:03:08,683
+Try it, no login needed.
+
